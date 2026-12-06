@@ -1,0 +1,13 @@
+flowchart LR
+  subgraph Browser
+    HTML[index.html<br/>structure, data-i18n keys, data-section]
+    CSS[css/style.css<br/>layout, theme, responsive]
+    APP[js/app.js<br/>setLang, renderSubjects, renderList, setupMenu]
+    DICT[js/i18n.js<br/>kk, ru, en texts]
+    LS[(localStorage<br/>lang)]
+  end
+  HTML --> CSS
+  HTML --> APP
+  APP --> DICT
+  APP <--> LS
+  APP --> HTML

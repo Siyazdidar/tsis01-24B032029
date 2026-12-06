@@ -1,0 +1,32 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language between Kazakh Russian and English on every main page,high,1
+FR-02,FR,,Switching language updates html lang title and meta description,high,1
+FR-03,FR,,Intro section with short self-introduction,high,1
+FR-04,FR,,Education section: KBTU major year and previous high school,high,1
+FR-05,FR,,Subjects section lists the six current courses with short descriptions,medium,1
+FR-06,FR,,Activities section covers gym chess and achievements (karate and hackathons),medium,1
+FR-07,FR,,Projects section links only to safe public pages,medium,2
+FR-08,FR,,Plans section describes my goal (full-stack developer) and summer job search,medium,2
+FR-09,FR,,Contact section with a method that exposes no private data and a privacy statement,high,2
+NFR-01,NFR,,Responsive layout with no horizontal scrolling at 375 px width,high,1
+NFR-02,NFR,,Accessibility: alt text keyboard navigation visible focus skip link and sufficient contrast,high,1
+NFR-03,NFR,,Privacy: no phone address grades documents or private photos are published,high,1
+NFR-04,NFR,,Security: HTTPS only no secrets in repository no external scripts and no http assets,high,2
+NFR-05,NFR,,Performance: no external requests and a small page weight,medium,2
+NFR-06,NFR,,Maintainability: all text separated from markup in one dictionary file,medium,2
+US-01,US,FR-01,As a visitor I want to read the site in Russian so that I understand it easily,high,1
+AC-01,AC,US-01,"Given the home page, When I select RU, Then the visible text is Russian and html lang is ru",high,1
+US-02,US,FR-01,As a visitor I want to read the site in Kazakh so that I can use my native language,high,1
+AC-02,AC,US-02,"Given the home page, When I select KK, Then the visible text is Kazakh and html lang is kk",high,1
+US-03,US,FR-02,As a visitor I want to read the site in English and keep my choice so that I do not re-select it,high,1
+AC-03,AC,US-03,"Given the home page, When I select EN, Then the visible text is English and html lang is en",high,1
+AC-04,AC,US-03,"Given I selected KK, When I reload the page, Then the site is still in Kazakh",medium,1
+US-04,US,FR-04,As a recruiter I want to see education and current subjects so that I can assess the background,high,1
+AC-05,AC,US-04,"Given the education section, When I read it, Then it shows KBTU, Information Systems, 3rd year and Gymnasium No. 60",high,1
+AC-06,AC,US-04,"Given the subjects section, When I read it, Then it lists six courses with short descriptions",high,1
+US-05,US,NFR-01,As a mobile visitor I want the site to fit my screen so that I can read it without zooming,high,2
+AC-07,AC,US-05,"Given a 375 px wide screen, When I open any language, Then there is no horizontal scrolling",high,2
+AC-08,AC,US-05,"Given a 375 px wide screen, When I tap the menu button, Then the navigation links appear",medium,2
+US-06,US,FR-09,As a privacy-conscious visitor I want to know what data the site collects so that I can trust it,high,2
+AC-09,AC,US-06,"Given the privacy section, When I read it in any language, Then it states no forms cookies or analytics and no phone address or grades",high,2
+AC-10,AC,US-06,"Given the contact section, When I click the GitHub button, Then the profile opens over HTTPS",medium,2

@@ -1,0 +1,17 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant App as app.js
+  participant D as i18n.js dictionary
+  participant LS as localStorage
+  V->>B: open site
+  B->>App: load
+  App->>LS: read saved language
+  LS-->>App: kk, ru, en or nothing
+  App->>D: get texts for language
+  App->>B: fill data-i18n elements, set html lang and title
+  V->>B: click lang-kk, lang-ru or lang-en
+  B->>App: click event
+  App->>D: get texts
+  App->>B: update page
+  App->>LS: save language
