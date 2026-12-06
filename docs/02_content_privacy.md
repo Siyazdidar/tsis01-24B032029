@@ -30,7 +30,7 @@ No other person is named or shown, so no third-party permission is needed.
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 - Oversharing: only public items above are on the site; the privacy statement says what is not published.
 - Copyright: no external photos or icons; no copied code or text.
-- False claims: AI must not invent achievements or plans; unverified items remain `TODO` and are filled only with true facts.
+- False claims: AI must not invent achievements or plans; unverified items stay off the site and are added only as true facts.
 - Bias in generated text: I read the generated wording of each language for stereotypes and misleading claims.
 - Account security: GitHub and InfinityFree accounts use strong unique passwords and 2FA where offered; no credentials in the repository or its history.
 

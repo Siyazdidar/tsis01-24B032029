@@ -14,6 +14,7 @@ A one-page personal website in Kazakh, Russian and English: intro, education, su
 ## How to run
 Static site, no build step. Open `src/index.html` in a browser, or serve it:
 `cd src && python3 -m http.server 8000` then open http://localhost:8000.
+Automated tests: `node --test tests/site.spec.js` (needs the `playwright` package with Chromium; covers AC-01 to AC-08).
 Deploy: upload the contents of `src/` into `htdocs/` via InfinityFree File Manager or FTP.
 
 ## Repository map

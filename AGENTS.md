@@ -12,7 +12,7 @@ Static personal website (HTML, CSS, vanilla JS) for a KBTU student. Three langua
 - Every language needs every key. Keep terminology identical across languages.
 - Required markers: `data-testid="lang-kk|lang-ru|lang-en"`, `data-testid="menu"`, `data-section` (intro, education, subjects, activities, projects, plans, contact, privacy).
 - Switching language must update `<html lang>`, `<title>` and the meta description.
-- Never invent facts about the owner. Unknown details stay as `TODO` until the owner supplies them.
+- Never invent facts about the owner. Unknown details stay out of the site until the owner supplies them.
 - Never add phone, address, grades, documents, private photos or secrets.
 
 ## Acceptance criteria

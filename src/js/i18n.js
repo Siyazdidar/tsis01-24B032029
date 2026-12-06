@@ -1,5 +1,4 @@
-/* All visible text and metadata, in three languages.
-   Search for "TODO" to find details the owner still has to fill in. */
+/* All visible text and metadata, in three languages. */
 window.I18N = {
   ru: {
     title: "Дидар Сиязбеков — студент KBTU",

@@ -22,7 +22,7 @@ One-page static site with sections: intro, education, subjects, activities and a
 | --- | --- |
 | Poor Kazakh or Russian translation | Review each text myself; ask a native reader |
 | Publishing private data | Classification table in `02_content_privacy.md` |
-| AI invents facts about me | Unknown items stay `TODO` until I supply them; review all text |
+| AI invents facts about me | Unknown items stay out of the site until I supply true facts; review all text |
 | Hosting downtime | Keep a local backup and the GitHub repository |
 | Similar site to another student | Own content, own design |
 

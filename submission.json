@@ -2,12 +2,15 @@
   "student_id": "24B032029",
   "full_name": "Didar Siyazbekov",
   "group": "Tue, 13 - 16",
-  "site_url": "https://24b032029.freedev.app/",
+  "site_url": "https://24b032029.freedev.app",
   "repo_url": "https://github.com/Siyazdidar/tsis01-24B032029",
   "release_tag": "v1.0",
   "vibe_platform": "Claude (claude.ai)",
   "vibe_project_url": "",
   "languages": ["kk", "ru", "en"],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Page text is rendered by JavaScript; without JavaScript only a short notice is shown",
+    "Single page site: no login, no forms"
+  ]
 }

@@ -1,4 +1,4 @@
-URL: https://
+URL: https://24b032029.freedev.app
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: Page text is rendered by JavaScript (a short notice is shown without it); single page site with no login or forms.
